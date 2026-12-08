@@ -1,0 +1,2 @@
+symbol,name,bucket,close,breakout_level,base_months,base_start,vol_x_10wk,weekly_close_pos,ext_vs_10m_ma_pct,base_drawdown_pct,off_high_pct,turnover_cr,sources,weekly_candle_final,spliced_today,s3_pass,s4_score,s3_fail
+MANCREDIT,Mangal Credit and Fincorp Limited,WATCH,299.65,266.14,0.7,2026-11-16,2.6,0.82,31.0,14.9,2.76,46.2,52w_high+price_gainer+volume_gainer,False,True,True,2,
