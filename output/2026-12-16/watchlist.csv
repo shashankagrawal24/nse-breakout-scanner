@@ -1,0 +1,2 @@
+symbol,name,bucket,close,breakout_level,base_months,base_start,vol_x_10wk,weekly_close_pos,ext_vs_10m_ma_pct,base_drawdown_pct,off_high_pct,turnover_cr,sources,weekly_candle_final,spliced_today,s3_pass,s4_score,s3_fail
+QUICKHEAL,Quick Heal Technologies Limited,WATCH,285.4,273.75,12.0,2025-12-15,1.7,0.9,71.3,56.3,2.25,443.2,52w_high,False,False,True,2,
