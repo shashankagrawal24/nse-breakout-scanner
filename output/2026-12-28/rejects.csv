@@ -1,0 +1,85 @@
+symbol,stage,detail
+ACCPL,S0_series,ST
+ADD,S0_series,ST
+AERONEU,S0_series,BE
+AKUMS,S1_red_close,-2.50% on the day
+APPLCONTNR,S1_red_close,-8.32% on the day
+BIRLALIQID,S0_fund,ETF/index fund
+CLCIND,S0_series,BE
+DEFENCBEES,S0_fund,ETF/index fund
+DSKULKARNI,S0_series,BE
+EBANK10,S0_fund,ETF/index fund
+ELIQUID,S0_fund,ETF/index fund
+EMAPARTNER,S0_series,SM
+ENCUBE,S1_red_close,-2.12% on the day
+ENGINERSIN,S1_base_short,base 4d — rolling high
+FINEORG,S1_base_short,base 4d — rolling high
+GALAPREC,S1_base_short,base 6d — rolling high
+GILT10BETA,S0_fund,ETF/index fund
+GLOBAL,S0_series,BE
+GRANDOAK,S1_red_close,-4.99% on the day
+GUJVICTORY,S1_red_close,-3.11% on the day
+HARSHA,S1_off_high,closed 4.1% off day high
+HDFCLIQUID,S0_fund,ETF/index fund
+HEALTHY,S0_fund,ETF/index fund
+INDTONER,S1_off_high,closed 3.6% off day high
+INTEGRIS,S1_base_short,base 4d — rolling high
+ISFT,S1_base_short,base 6d — rolling high
+KKJEWELS,S0_series,ST
+LALBABA,S1_base_short,base 4d — rolling high
+LIQGRWBEES,S0_fund,ETF/index fund
+LIQUIDSBI,S0_fund,ETF/index fund
+LIQUIDSHRI,S0_fund,ETF/index fund
+LUMAXTECH,S1_base_short,base 4d — rolling high
+MASTER,S0_series,SM
+MILEGEARS,S1_red_close,-1.10% on the day
+MITTAL,S1_red_close,-2.25% on the day
+MKJEWELS,S1_off_high,closed 7.9% off day high
+MONOMARK,S1_base_short,base 4d — rolling high
+NGIL,S1_base_short,base 5d — rolling high
+PRISMOYO,S1_red_close,-2.09% on the day
+PRIVISCL,S1_base_short,base 4d — rolling high
+RFBL,S0_series,ST
+SAAKSHI,S0_series,SM
+SAICAPI,S1_red_close,-10.00% on the day
+SBIDEFETF,S0_fund,ETF/index fund
+SECLEDBETA,S0_fund,ETF/index fund
+TOTAL,S1_base_short,base 4d — rolling high
+WCART-RE,S0_series,ST
+IZMO,S1_off_high,closed 4.9% off day high
+GSEC5IETF,S0_fund,ETF/index fund
+APOLLOPIPE,S1_off_high,closed 4.5% off day high
+GREENPLY,S1_red_close,-1.84% on the day
+TENNIND,S1_off_high,closed 5.3% off day high
+NAVKARURB,S1_red_close,-5.88% on the day
+JAIPURKURT,S1_red_close,-19.96% on the day
+CONSUMAXIS,S0_fund,ETF/index fund
+ISTLTD,S1_red_close,-9.77% on the day
+SUNCLAY,S1_red_close,-9.55% on the day
+GRAUWEIL,S1_red_close,-2.06% on the day
+SHAHALLOYS,S1_red_close,-1.47% on the day
+SUKHJITS,S1_red_close,-4.47% on the day
+BBETF0432,S0_fund,ETF/index fund
+KOTIC,S1_red_close,-4.39% on the day
+CAMLIN-RE1,S0_series,BE
+RIR,S1_off_high,closed 6.9% off day high
+ALPA,S1_off_high,closed 7.7% off day high
+ANJALILAB,S2_data,DATA UNAVAILABLE (1 bars)
+RENTOMOJO,S2_data,DATA UNAVAILABLE (68 bars)
+RAMKY,S2_no_new_high,day high 335.90 < 52w high 590.65
+INDOWIND,S0_turnover,Rs 2.3 cr
+SVLL,S0_turnover,Rs 0.6 cr
+ACEVECTOR,S2_data,DATA UNAVAILABLE (1 bars)
+SUPREME,S0_turnover,Rs 4.7 cr
+BONLON,S2_data,DATA UNAVAILABLE (207 bars)
+IMAGICAA,S2_no_new_high,day high 40.49 < 52w high 62.00
+MADHAV,S0_turnover,Rs 0.0 cr
+GABRIEL,S2_no_new_high,day high 1438.00 < 52w high 1690.00
+MASKINVEST,S0_turnover,Rs 0.0 cr
+TIJARIA,S0_turnover,Rs 0.1 cr
+GATECH,S0_turnover,Rs 2.6 cr
+HAZOOR,S2_data,DATA UNAVAILABLE (89 bars)
+BMWVENTLTD,S2_no_new_high,day high 66.90 < 52w high 74.50
+MKPL,S0_turnover,Rs 0.2 cr
+SHALPAINTS,S2_no_new_high,day high 115.53 < 52w high 158.78
+ITAXIS,S0_turnover,Rs 0.1 cr

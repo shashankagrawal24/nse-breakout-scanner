@@ -1,0 +1,23 @@
+[
+ {
+  "symbol": "STARHEALTH",
+  "name": "Star Health and Allied Insurance Company Limited",
+  "bucket": "REJECTED",
+  "close": 648.0,
+  "breakout_level": 639.75,
+  "base_months": 0.6,
+  "base_start": "2026-12-09",
+  "vol_x_10wk": 0.3,
+  "weekly_close_pos": 0.58,
+  "ext_vs_10m_ma_pct": 16.6,
+  "base_drawdown_pct": 7.3,
+  "off_high_pct": 0.92,
+  "turnover_cr": 38.2,
+  "sources": "52w_high",
+  "weekly_candle_final": false,
+  "spliced_today": true,
+  "s3_pass": false,
+  "s4_score": 3,
+  "s3_fail": "c2 weak close in weekly range"
+ }
+]
