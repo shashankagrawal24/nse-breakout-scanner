@@ -1,0 +1,90 @@
+symbol,stage,detail
+360ONE,S1_red_close,-2.39% on the day
+ACCPL,S0_series,ST
+AEGISLOG,S1_base_short,base 0d — rolling high
+AERONEU,S0_series,BE
+AETHER,S1_off_high,closed 3.6% off day high
+AIMTRON,S0_series,SM
+ALIVUS,S1_red_close,-0.90% on the day
+ANANDRATHI,S1_red_close,-0.80% on the day
+BIOCON,S1_base_short,base 0d — rolling high
+BIRLALIQID,S0_fund,ETF/index fund
+CAMLIN-RE1,S0_series,BE
+CHALET,S1_base_short,base 0d — rolling high
+CLCIND,S0_series,BE
+CPPLUS,S1_base_short,base 0d — rolling high
+CRAFTSMAN,S1_base_short,base 0d — rolling high
+DHOOTTRANS,S1_base_short,base 0d — rolling high
+DIVISLAB,S1_base_short,base 0d — rolling high
+DSKULKARNI,S0_series,BE
+EASTSILK,S0_series,BE
+EMAPARTNER,S0_series,SM
+ENDURANCE,S1_base_short,base 0d — rolling high
+ETERNAL,S1_base_short,base 0d — rolling high
+GLENMARK,S1_base_short,base 0d — rolling high
+GLOBAL,S0_series,BE
+GROWW,S1_base_short,base 0d — rolling high
+GROWWLIQID,S0_fund,ETF/index fund
+GROWWNXT50,S0_fund,ETF/index fund
+INDGN,S1_red_close,-1.68% on the day
+KBUILD,S0_series,BE
+KEN,S0_series,SM
+KKJEWELS,S0_series,ST
+KRISHANA,S1_red_close,-3.05% on the day
+LIQGRWBEES,S0_fund,ETF/index fund
+LIQUIDSHRI,S0_fund,ETF/index fund
+MASKINVEST,S1_base_short,base 0d — rolling high
+MASTER,S0_series,SM
+MEDANTA,S1_red_close,-0.07% on the day
+MONOMARK,S1_base_short,base 0d — rolling high
+MOTILALOFS,S1_red_close,+0.00% on the day
+PRIVISCL,S1_red_close,-2.84% on the day
+RFBL,S0_series,ST
+RUBICON,S1_base_short,base 0d — rolling high
+SAILIFE,S1_red_close,-0.43% on the day
+SANSERA,S1_base_short,base 0d — rolling high
+SCPL,S1_off_high,closed 6.8% off day high
+SDE,S1_red_close,-7.62% on the day
+SONACOMS,S1_base_short,base 0d — rolling high
+STARHEALTH,S1_red_close,-5.22% on the day
+SUNPHARMA,S1_base_short,base 0d — rolling high
+SUPREET,S1_red_close,-6.05% on the day
+UJINPHARMA,S1_base_short,base 0d — rolling high
+VALUE360,S0_series,ST
+WCART-RE,S0_series,ST
+MPIMANIPAL,S1_off_high,closed 3.1% off day high
+BANK10BETF,S0_fund,ETF/index fund
+NICCOPAR,S1_red_close,-5.34% on the day
+GENESYS,S1_off_high,closed 8.1% off day high
+BANKADD,S0_fund,ETF/index fund
+MOALPHA50,S0_fund,ETF/index fund
+ABSLAMC,S1_red_close,-0.34% on the day
+GILLETTE,S1_red_close,-5.70% on the day
+ELDEHSG,S1_red_close,-7.28% on the day
+BANKBETF,S0_fund,ETF/index fund
+JSWDULUX,S1_red_close,-2.36% on the day
+LOWVOL,S0_fund,ETF/index fund
+LLOYDSME,S1_red_close,-6.51% on the day
+GKWLIMITED,S1_red_close,-0.55% on the day
+ASTAR,S1_off_high,closed 6.2% off day high
+TIERAMET,S1_off_high,closed 5.9% off day high
+SBIDEFETF,S0_fund,ETF/index fund
+ARROWGREEN,S2_no_new_high,day high 705.50 < 52w high 952.75
+ASHOKA,S2_no_new_high,day high 105.67 < 52w high 177.90
+SUMICHEM,S2_no_new_high,day high 348.20 < 52w high 572.05
+SUNTV,S2_no_new_high,day high 554.50 < 52w high 713.85
+NGLFINE,S2_no_new_high,day high 3235.00 < 52w high 3602.00
+KIRLOSBROS,S2_no_new_high,day high 1650.00 < 52w high 2189.20
+AXISCADES,S2_no_new_high,day high 1914.40 < 52w high 2360.00
+NDLVENTURE,S0_turnover,Rs 3.5 cr
+CREST,S0_turnover,Rs 0.5 cr
+PRITI,S0_turnover,Rs 0.4 cr
+SHEMAROO,S0_turnover,Rs 0.6 cr
+HBSL,S0_turnover,Rs 0.1 cr
+RBZJEWEL,S2_no_new_high,day high 170.55 < 52w high 213.00
+TIJARIA,S0_turnover,Rs 0.1 cr
+ANMOL,S0_turnover,Rs 0.2 cr
+PANCHMAHQ,S2_data,DATA UNAVAILABLE (91 bars)
+FLUOROCHEM,S2_no_new_high,day high 5667.00 < 52w high 5750.00
+ENERGYAXIS,S2_data,DATA UNAVAILABLE (81 bars)
+RKEC,S0_turnover,Rs 0.1 cr
