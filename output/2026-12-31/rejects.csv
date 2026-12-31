@@ -1,0 +1,73 @@
+symbol,stage,detail
+ACCPL,S0_series,ST
+AEGISLOG,S1_base_short,base 1d — rolling high
+AERONEU,S0_series,BE
+AIMTRON,S0_series,SM
+ALICON,S1_off_high,closed 3.9% off day high
+BIRLALIQID,S0_fund,ETF/index fund
+CAMLIN-RE1,S0_series,BE
+CHALET,S1_base_short,base 1d — rolling high
+CLCIND,S0_series,BE
+DSKULKARNI,S0_series,BE
+EASTSILK,S0_series,BE
+EMAPARTNER,S0_series,SM
+ENDURANCE,S1_base_short,base 1d — rolling high
+EQUAL50ADD,S0_fund,ETF/index fund
+ETERNAL,S1_base_short,base 1d — rolling high
+FIBE,S1_off_high,closed 4.3% off day high
+FORCEMOT,S1_base_short,base 8d — rolling high
+GILT10BETA,S0_fund,ETF/index fund
+GLOBAL,S0_series,BE
+HALDYNGL,S1_off_high,closed 5.3% off day high
+HEALTHIETF,S0_fund,ETF/index fund
+HONASA,S1_base_short,base 8d — rolling high
+KEN,S0_series,SM
+KKJEWELS,S0_series,ST
+LIQGRWBEES,S0_fund,ETF/index fund
+LIQUIDSHRI,S0_fund,ETF/index fund
+LUMAXTECH,S1_base_short,base 2d — rolling high
+MAHICKRA,S0_series,SM
+PVTBANK,S0_fund,ETF/index fund
+RFBL,S0_series,ST
+SCPL,S1_base_short,base 1d — rolling high
+SONACOMS,S1_red_close,+0.00% on the day
+SUPREMEENG,S0_series,BZ
+TECHD,S0_series,ST
+THELEELA,S1_off_high,closed 3.3% off day high
+TOP15IETF,S0_fund,ETF/index fund
+UJINPHARMA,S1_red_close,-5.63% on the day
+WCART-RE,S0_series,ST
+SMALLGROWW,S0_fund,ETF/index fund
+DBL,S1_off_high,closed 4.7% off day high
+IKIO,S1_off_high,closed 4.7% off day high
+SURAJLTD,S1_red_close,-2.68% on the day
+BLBLIMITED,S1_red_close,-11.12% on the day
+BHARATWIRE,S1_off_high,closed 5.1% off day high
+TRANSCOR,S1_off_high,closed 4.7% off day high
+SILVERAG,S0_fund,ETF/index fund
+SUPERHOUSE,S1_red_close,-5.67% on the day
+TIERAMET,S1_off_high,closed 5.9% off day high
+5PAISA,S1_off_high,closed 4.4% off day high
+DOLPHIN,S2_no_new_high,day high 566.90 < 52w high 749.50
+ASALCBR,S2_no_new_high,day high 455.50 < 52w high 1014.90
+UNIVCABLES,S2_no_new_high,day high 1034.00 < 52w high 1774.90
+TIRUMALCHM,S2_no_new_high,day high 104.51 < 52w high 251.01
+WAKEFIT,S2_data,DATA UNAVAILABLE (257 bars)
+JSLL,S2_no_new_high,day high 265.65 < 52w high 809.00
+KLBRENG-B,S2_data,DATA UNAVAILABLE (92 bars)
+SETCO,S0_turnover,Rs 1.1 cr
+GLOBALE,S0_turnover,Rs 0.0 cr
+WANBURY,S2_no_new_high,day high 167.05 < 52w high 358.85
+NPST,S2_no_new_high,day high 1740.10 < 52w high 1934.00
+NELCAST,S2_no_new_high,day high 216.51 < 52w high 221.95
+HINDCOPPER,S2_no_new_high,day high 372.60 < 52w high 760.05
+GALLANTT,S2_no_new_high,day high 521.00 < 52w high 948.00
+UEL,S0_turnover,Rs 0.4 cr
+DNAMEDIA,S0_turnover,Rs 0.1 cr
+KRITI,S0_turnover,Rs 0.2 cr
+NORBTEAEXP,S0_turnover,Rs 0.0 cr
+CGCL,S2_no_new_high,day high 248.70 < 52w high 287.45
+UNITEDPOLY,S2_no_new_high,day high 59.50 < 52w high 61.73
+ACEVECTOR,S2_data,DATA UNAVAILABLE (1 bars)
+VIKASECO,S0_turnover,Rs 0.5 cr
+SINTERCOM,S0_turnover,Rs 0.1 cr
